@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+**/ .env
+**/.env.*
+
+# Build artifacts
+dist/
+dist-ssr/
+.output/
+.nitro/
+.vercel/
+.lovable/
+.expo/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+
+# Mobile native directories
+ios/
+android/
+**/ios/
+**/android/
+
+# Keys and logs
+*.log
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+*.sw?
+.DS_Store
+.vscode/
+.idea/
+.kotlin/
